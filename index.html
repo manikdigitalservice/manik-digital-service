@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Manik Digital Service</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#222;
+    line-height:1.6;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    padding:18px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:18px;
+}
+
+.hero{
+    min-height:500px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#1565c0,#42a5f5);
+    color:white;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 28px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn-white{
+    background:white;
+    color:#1565c0;
+}
+
+section{
+    padding:70px 7%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.title h2{
+    font-size:32px;
+    color:#0d47a1;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px 20px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 20px #ddd;
+}
+
+.card .icon{
+    font-size:45px;
+}
+
+.card h3{
+    margin:15px 0;
+    color:#1565c0;
+}
+
+.about{
+    background:white;
+}
+
+.about-box{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+}
+
+.pricing{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.price-card{
+    background:white;
+    text-align:center;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px #ddd;
+}
+
+.price{
+    font-size:28px;
+    color:green;
+    font-weight:bold;
+    margin:15px;
+}
+
+.price-card ul{
+    list-style:none;
+}
+
+.price-card li{
+    padding:7px;
+}
+
+/* Training */
+.training{
+    background:#e8f5e9;
+}
+
+.training-box{
+    max-width:850px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px #ddd;
+}
+
+.training-box ul{
+    list-style:none;
+    margin-top:20px;
+}
+
+.training-box li{
+    padding:8px 0;
+}
+
+/* Payment */
+.payment{
+    background:#fff8e1;
+}
+
+.payment-box{
+    max-width:650px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px #ddd;
+    text-align:center;
+}
+
+.payment-item{
+    margin:15px 0;
+    padding:15px;
+    border-radius:10px;
+    background:#f5f5f5;
+}
+
+.payment-item h3{
+    margin-bottom:5px;
+}
+
+.number{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.contact{
+    background:#e3f2fd;
+    text-align:center;
+}
+
+.contact p{
+    margin:10px;
+    font-size:18px;
+}
+
+.contact-btn{
+    display:inline-block;
+    padding:14px 25px;
+    margin:10px;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.whatsapp{
+    background:#25D366;
+}
+
+.email{
+    background:#d93025;
+}
+
+.facebook{
+    background:#1877F2;
+}
+
+footer{
+    background:#102027;
+    color:white;
+    text-align:center;
+    padding:30px 15px;
+}
+
+@media(max-width:700px){
+
+    header{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    nav{
+        text-align:center;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:5px;
+        font-size:14px;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+
+    <div class="logo">
+        Manik Digital
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#training">Training</a>
+        <a href="#pricing">Price</a>
+        <a href="#payment">Payment</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+
+<!-- Home -->
+<section class="hero" id="home">
+
+    <div>
+
+        <h1>
+            স্বাগতম Manik Digital Service-এ
+        </h1>
+
+        <p>
+            Digital Service, Computer Training,
+            CV, Design, Data Entry এবং Website Service
+            সহজে পাওয়ার জন্য আমাদের সাথে যোগাযোগ করুন।
+        </p>
+
+        <a href="#services" class="btn btn-white">
+            আমাদের সার্ভিস দেখুন
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- Services -->
+<section id="services">
+
+    <div class="title">
+
+        <h2>
+            আমাদের সার্ভিস
+        </h2>
+
+        <p>
+            আপনার প্রয়োজন অনুযায়ী সার্ভিস বেছে নিন
+        </p>
+
+    </div>
+
+
+    <div class="services">
+
+
+        <div class="card">
+
+            <div class="icon">
+                📄
+            </div>
+
+            <h3>
+                CV তৈরি
+            </h3>
+
+            <p>
+                Professional CV ও Resume তৈরি করে দেওয়া হয়।
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">
+                🎨
+            </div>
+
+            <h3>
+                Banner Design
+            </h3>
+
+            <p>
+                Facebook, ব্যবসা ও বিভিন্ন অনুষ্ঠানের Banner Design।
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">
+                ⌨️
+            </div>
+
+            <h3>
+                Data Entry
+            </h3>
+
+            <p>
+                Typing, Data Entry ও সাধারণ Computer কাজ।
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">
+                💻
+            </div>
+
+            <h3>
+                Computer Service
+            </h3>
+
+            <p>
+                সাধারণ Computer ও Software সম্পর্কিত সহায়তা।
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">
+                📱
+            </div>
+
+            <h3>
+                Social Media Design
+            </h3>
+
+            <p>
+                Facebook ও অন্যান্য Social Media-এর পোস্ট ডিজাইন।
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="icon">
+                🌐
+            </div>
+
+            <h3>
+                Website Design
+            </h3>
+
+            <p>
+                ছোট ব্যবসা ও ব্যক্তিগত Website তৈরি।
+            </p>
+
+        </div>
+
+
+        <!-- New Computer Training Service -->
+        <div class="card">
+
+            <div class="icon">
+                🎓
+            </div>
+
+            <h3>
+                Computer Training
+            </h3>
+
+            <p>
+                Beginner থেকে Basic Computer Operation পর্যন্ত
+                প্রশিক্ষণ দেওয়া হয়।
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- About -->
+<section class="about" id="about">
+
+    <div class="title">
+
+        <h2>
+            আমাদের সম্পর্কে
+        </h2>
+
+    </div>
+
+
+    <div class="about-box">
+
+        <p>
+            Manik Digital Service একটি অনলাইন ডিজিটাল সার্ভিস
+            ও Computer Training প্ল্যাটফর্ম।
+        </p>
+
+        <br>
+
+        <p>
+            CV তৈরি, Banner Design, Data Entry, Social Media Design,
+            Website Design এবং Computer Training-এর মতো সার্ভিস
+            প্রদান করা হয়।
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Computer Training -->
+<section class="training" id="training">
+
+    <div class="title">
+
+        <h2>
+            🎓 Computer Training
+        </h2>
+
+        <p>
+            কম্পিউটার শেখার জন্য আমাদের প্রশিক্ষণ
+        </p>
+
+    </div>
+
+
+    <div class="training-box">
+
+        <h3>
+            Basic Computer Training
+        </h3>
+
+        <p>
+            একদম শুরু থেকে কম্পিউটারের প্রয়োজনীয় বিষয়গুলো শেখানো হয়।
+        </p>
+
+
+        <ul>
+
+            <li>
+                ✔ Computer Basic
+            </li>
+
+            <li>
+                ✔ Hardware ও Software পরিচিতি
+            </li>
+
+            <li>
+                ✔ Windows ব্যবহারের নিয়ম
+            </li>
+
+            <li>
+                ✔ File ও Folder Management
+            </li>
+
+            <li>
+                ✔ Bangla ও English Typing
+            </li>
+
+            <li>
+                ✔ Microsoft Word
+            </li>
+
+            <li>
+                ✔ Microsoft Excel
+            </li>
+
+            <li>
+                ✔ Microsoft PowerPoint
+            </li>
+
+            <li>
+                ✔ Internet Browsing
+            </li>
+
+            <li>
+                ✔ Email ব্যবহার
+            </li>
+
+            <li>
+                ✔ Printer ও Scanner-এর Basic ব্যবহার
+            </li>
+
+        </ul>
+
+
+        <p style="margin-top:20px; font-weight:bold;">
+            ভর্তি ও কোর্সের বিস্তারিত জানতে যোগাযোগ করুন।
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Pricing -->
+<section id="pricing">
+
+    <div class="title">
+
+        <h2>
+            💰 মূল্য তালিকা
+        </h2>
+
+        <p>
+            নিচের মূল্যগুলো নমুনা হিসেবে দেওয়া হয়েছে।
+        </p>
+
+    </div>
+
+
+    <div class="pricing">
+
+
+        <div class="price-card">
+
+            <h3>
+                Basic CV
+            </h3>
+
+            <div class="price">
+                ৳100
+            </div>
+
+            <ul>
+                <li>✔ সুন্দর CV</li>
+                <li>✔ Basic Design</li>
+                <li>✔ PDF File</li>
+            </ul>
+
+        </div>
+
+
+        <div class="price-card">
+
+            <h3>
+                Professional CV
+            </h3>
+
+            <div class="price">
+                ৳200
+            </div>
+
+            <ul>
+                <li>✔ Professional Design</li>
+                <li>✔ PDF File</li>
+                <li>✔ Editable File</li>
+            </ul>
+
+        </div>
+
+
+        <div class="price-card">
+
+            <h3>
+                Banner Design
+            </h3>
+
+            <div class="price">
+                ৳150+
+            </div>
+
+            <ul>
+                <li>✔ Custom Design</li>
+                <li>✔ High Quality</li>
+                <li>✔ Social Media Ready</li>
+            </ul>
+
+        </div>
+
+
+        <div class="price-card">
+
+            <h3>
+                Computer Training
+            </h3>
+
+            <div class="price">
+                Contact
+            </div>
+
+            <ul>
+                <li>✔ Basic Computer</li>
+                <li>✔ MS Word</li>
+                <li>✔ MS Excel</li>
+                <li>✔ Internet & Email</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Payment -->
+<section class="payment" id="payment">
+
+    <div class="title">
+
+        <h2>
+            💳 Payment
+        </h2>
+
+        <p>
+            সার্ভিসের পেমেন্টের জন্য নিচের নম্বরে যোগাযোগ করুন।
+        </p>
+
+    </div>
+
+
+    <div class="payment-box">
+
+
+        <div class="payment-item">
+
+            <h3>
+                📱 bKash
+            </h3>
+
+            <p class="number">
+                01317451128
+            </p>
+
+        </div>
+
+
+        <div class="payment-item">
+
+            <h3>
+                📱 Nagad
+            </h3>
+
+            <p class="number">
+                01317451128
+            </p>
+
+        </div>
+
+
+        <div class="payment-item">
+
+            <h3>
+                📱 Rocket
+            </h3>
+
+            <p class="number">
+                01317451128
+            </p>
+
+        </div>
+
+
+        <p style="margin-top:20px;">
+            পেমেন্ট করার আগে সার্ভিসের মূল্য ও পেমেন্টের নিয়ম
+            নিশ্চিত করে নিন।
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- Contact -->
+<section class="contact" id="contact">
+
+    <div class="title">
+
+        <h2>
+            📞 যোগাযোগ করুন
+        </h2>
+
+    </div>
+
+
+    <p>
+        📱 মোবাইল: 01317451128
+    </p>
+
+    <p>
+        📧 Gmail: piaralimanik@gmail.com
+    </p>
+
+    <p>
+        📍 Bangladesh
+    </p>
+
+
+    <a
+        class="contact-btn whatsapp"
+        href="https://wa.me/8801317451128">
+
+        WhatsApp
+
+    </a>
+
+
+    <a
+        class="contact-btn email"
+        href="mailto:piaralimanik@gmail.com">
+
+        Gmail
+
+    </a>
+
+
+    <a
+        class="contact-btn facebook"
+        href="https://facebook.com/">
+
+        Facebook
+
+    </a>
+
+</section>
+
+
+<!-- Footer -->
+<footer>
+
+    <h3>
+        Manik Digital Service
+    </h3>
+
+    <p>
+        Digital Service • CV • Design • Data Entry •
+        Website • Computer Training
+    </p>
+
+    <br>
+
+    <p>
+        📞 01317451128
+    </p>
+
+    <p>
+        📧 piaralimanik@gmail.com
+    </p>
+
+    <br>
+
+    <p>
+        © 2026 Manik Digital Service.
+        All Rights Reserved.
+    </p>
+  <a href="#order">Order Now 01317451128</a>
+
+</footer>
+
+
+</body>
+</html>
